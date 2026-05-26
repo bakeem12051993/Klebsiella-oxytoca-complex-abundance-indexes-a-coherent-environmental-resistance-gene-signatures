@@ -1,0 +1,42 @@
+# R session and history
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# Large or sensitive data — never commit
+prevail_master*
+*_progress.RData
+*.fastq
+*.fastq.gz
+*.bam
+*.sam
+*.bracken
+data/raw/
+data/processed/
+
+# Outputs that should be regenerable from scripts
+# (Comment out the next two lines if you want to commit final outputs)
+outputs/*.csv
+figures/*.png
+figures/*.pdf
+
+# But always keep these placeholder files so the empty dirs aren't lost
+!outputs/.gitkeep
+!figures/.gitkeep
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
